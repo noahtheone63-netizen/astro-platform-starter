@@ -1,21 +1,123 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import ContextAlert from '../components/ContextAlert.astro';
-import Markdown from '../components/Markdown.astro';
-
-const explainer = `
-An Astro website can go way beyond static pages - on the right platform.
-
-Netlify supports not only [Streaming SSR](https://docs.astro.build/en/guides/server-side-rendering/#html-streaming) and fast [Edge Middleware](https://docs.astro.build/en/guides/middleware/), but also [on-demand revalidation](https://www.netlify.com/blog/cache-tags-and-purge-api-on-netlify/) and [stale-while-revalidate](https://www.netlify.com/blog/swr-and-fine-grained-cache-control/). 
-Any page or data can be rebuilt only when needed, without site visitors ever getting a performance hit.
-`;
 ---
 
-<Layout title="Welcome to Astro.">
-    <ContextAlert class="mb-8" />
-    <h1 class="mb-10">Netlify Platform Starter for Astro</h1>
-    <Markdown content={explainer} class="mb-10 text-lg" />
-    <p>
-        <a href="https://docs.netlify.com/frameworks/astro/" class="btn btn-lg sm:min-w-64">Read the Docs</a>
-    </p>
-</Layout>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eternal Flowers | San Marco</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fffafc;
+      color: #333;
+    }
+    header {
+      background: #e63963;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      background: #ffedf2;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #e63963;
+      font-weight: bold;
+    }
+    .hero {
+      background: url("https://images.unsplash.com/photo-1526498460520-4c246339dccb") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .section h3 {
+      color: #e63963;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    footer {
+      background: #e63963;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Eternal Flowers</h1>
+    <p>Custom Floral Designs in San Marco</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Flowers that Last Forever</h2>
+    <p>Handmade arrangements crafted with love in San Marco.</p>
+  </section>
+
+  <section class="section" id="about">
+    <h3>About Us</h3>
+    <p>At Eternal Flowers, we create one-of-a-kind custom floral arrangements. Whether for weddings, anniversaries, or everyday moments, our flowers are designed to bring beauty and joy that lasts.</p>
+  </section>
+
+  <section class="section" id="gallery">
+    <h3>Gallery</h3>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df" alt="Bouquet">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Flower arrangement">
+      <img src="https://images.unsplash.com/photo-1520962915581-6f81d54d926b" alt="Custom flowers">
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <h3>Our Services</h3>
+    <p>🌸 Custom Bouquets<br>🌸 Wedding Arrangements<br>🌸 Eternal Preserved Flowers<br>🌸 Local Delivery in San Marco</p>
+  </section>
+
+  <section class="section" id="contact">
+    <h3>Contact Us</h3>
+    <p>Email: <a href="mailto:info@eternalflowers.com">info@eternalflowers.com</a></p>
+    <p>Phone: (555) 123-4567</p>
+    <p>Visit us in San Marco!</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Eternal Flowers | Made with love in San Marco</p>
+  </footer>
+</body>
+</html>
